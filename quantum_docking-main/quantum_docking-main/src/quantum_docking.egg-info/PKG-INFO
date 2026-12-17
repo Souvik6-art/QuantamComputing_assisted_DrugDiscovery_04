@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: quantum_docking
+Version: 0.1.0
+Summary: Quantum computing-assisted molecular docking system
+Author: Your Name
+Author-email: your.email@example.com
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Requires-Python: >=3.8
+Requires-Dist: qiskit>=0.45.0
+Requires-Dist: pennylane>=0.32.0
+Requires-Dist: openfermion>=1.5.0
+Requires-Dist: rdkit-pypi>=2023.3.1
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: scipy>=1.10.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
